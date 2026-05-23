@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biriri | Jornalismo Cultural & Música Brasileira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Botão para voltar ao topo -->
+    <button id="back-to-top" title="Voltar ao topo">↑</button>
+
+    <!-- Cabeçalho com Menu Responsivo -->
+    <header>
+        <nav class="container">
+            <div class="logo">BIRIRI<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Alternar tema">🌓</button>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Hero: Impacto Inicial -->
+        <section id="hero" class="reveal">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Sintonizado na <span class="highlight">Nova MPB</span>, Rap e Samba.</h1>
+                    <p>Jornalista cultural antenado nas novidades musicais brasileiras, transformando sons em narrativas.</p>
+                    <a href="#projetos" class="btn-primary">Ver Trabalhos</a>
+                </div>
+                <div class="hero-visual">
+                    <!-- Elemento decorativo psicodélico -->
+                    <div class="psychedelic-shape"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="container reveal">
+            <div class="section-header">
+                <h2>Quem é Biriri?</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Olá! Sou o Biriri, um comunicador apaixonado pela pulsação da música brasileira contemporânea. Meu trabalho foca em dar voz e contexto à <strong>Nova MPB</strong>, ao <strong>Rap</strong> e ao <strong>Samba</strong>, conectando artistas e públicos através de um jornalismo cultural vibrante e responsável.</p>
+                    <p>Acredito que a arte é a ferramenta mais potente de transformação social e expressão de identidade no Brasil.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>Foco</h3>
+                        <p>Cultura & Arte</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Vibe</h3>
+                        <p>Jovem & Antenado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Habilidades -->
+        <section id="habilidades" class="bg-alt reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Habilidades & Interesses</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-icon">🎙️</div>
+                        <h3>Jornalismo Cultural</h3>
+                        <p>Cobertura de eventos, entrevistas e análises profundas sobre a cena musical.</p>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">📱</div>
+                        <h3>Comunicação</h3>
+                        <p>Estratégias digitais para artistas e marcas do setor criativo.</p>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">🎵</div>
+                        <h3>Curadoria Musical</h3>
+                        <p>Identificação de tendências e novos talentos na música brasileira.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Projetos com Filtro -->
+        <section id="projetos" class="container reveal">
+            <div class="section-header">
+                <h2>Projetos & Ensaios</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Tudo</button>
+                    <button class="filter-btn" data-filter="noticia">Notícias</button>
+                    <button class="filter-btn" data-filter="ensaio">Ensaios</button>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <!-- Card 1 -->
+                <article class="project-card" data-category="ensaio">
+                    <div class="card-img" style="background-color: var(--accent-color);"></div>
+                    <div class="card-content">
+                        <span class="tag">Ensaio</span>
+                        <h3>A Psicodelia no Rap Nacional</h3>
+                        <p>Uma análise sobre como novos produtores estão resgatando timbres dos anos 70.</p>
+                        <a href="#" class="read-more">Ler mais →</a>
+                    </div>
+                </article>
+                <!-- Card 2 -->
+                <article class="project-card" data-category="noticia">
+                    <div class="card-img" style="background-color: var(--primary-color);"></div>
+                    <div class="card-content">
+                        <span class="tag">Notícia</span>
+                        <h3>Destaques da Nova MPB 2026</h3>
+                        <p>Os álbuns que estão definindo o som do Brasil este ano.</p>
+                        <a href="#" class="read-more">Ler mais →</a>
+                    </div>
+                </article>
+                <!-- Card 3 -->
+                <article class="project-card" data-category="ensaio">
+                    <div class="card-img" style="background-color: var(--highlight-color);"></div>
+                    <div class="card-content">
+                        <span class="tag">Ensaio</span>
+                        <h3>O Samba como Resistência</h3>
+                        <p>Explorando as raízes e o futuro do gênero mais brasileiro de todos.</p>
+                        <a href="#" class="read-more">Ler mais →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato" class="bg-alt reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Vamos conversar?</h2>
+                    <p>Interessado em colaborações, pautas ou apenas trocar uma ideia sobre música?</p>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Seu E-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Sua Mensagem" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Biriri - Jornalismo & Cultura</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
